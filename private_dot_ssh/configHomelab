@@ -1,0 +1,7 @@
+Host tars-proxmox
+        HostName 192.168.100.2
+        user root
+
+Host tars-core
+        HostName 192.168.100.117
+        user dapzer
